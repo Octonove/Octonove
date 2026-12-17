@@ -1,17 +1,74 @@
 # Antonio J. Bergoños
 
-I build [tools for AI agents](https://nomteck.com/tools) and make browser games as [Nomteck](https://nomteck.com). Some of the soldiers I designed for Strategyon became playable fighters in Brawliseum.
+I build custom software for businesses at [Octonove](https://octonove.com/). I also make open-source tools for AI and animation, and publish browser games as [Nomteck](https://nomteck.com/).
 
-## [Browser games on Nomteck](https://nomteck.com/games)
+**[Discuss a project](https://octonove.com/contacto/)** · [LinkedIn](https://www.linkedin.com/in/antonio-j-bergonos/) · [En español](https://nomteck.com/es)
 
-[![Watch 30 seconds of gameplay from all three games](https://nomteck.com/art/games.jpg)](https://nomteck.com/art/nomteck-games.mp4)
+## Selected work
 
-| Trailer | Play in your browser |
-| --- | --- |
-| [<img src="https://nomteck.com/art/trailer-brawliseum.jpg" width="216" alt="Watch the Brawliseum trailer">](https://www.youtube.com/watch?v=b7AI4i7w-C4) | **[Brawliseum](https://nomteck.com/games#brawliseum)** · Pick a fighter and time your jumps in an arena brawler for 2–6 players.<br>[Watch trailer · 19 s](https://www.youtube.com/watch?v=b7AI4i7w-C4) |
-| [<img src="https://nomteck.com/art/trailer-strategyon.jpg" width="216" alt="Watch the Strategyon trailer">](https://www.youtube.com/watch?v=Xs11MOjX-0U) | **[Strategyon](https://nomteck.com/games#strategyon)** · Command an army in real time. Hold the bridge or fall back to defend the castle?<br>[Watch trailer · 21 s](https://www.youtube.com/watch?v=Xs11MOjX-0U) |
-| [<img src="https://nomteck.com/art/trailer-bastiones-ii.jpg" width="216" alt="Watch the Bastiones II trailer">](https://www.youtube.com/watch?v=N8rbyD8IkOU) | **[Bastiones II](https://nomteck.com/games#bastiones)** · Use Cruzada (E), then hold any two of the five bridges at once for a total of 25 seconds.<br>[Watch trailer · 20 s](https://www.youtube.com/watch?v=N8rbyD8IkOU) |
+<table>
+<tr>
+<td width="50%" align="center">
+<a href="https://nomteck.com/projects/capataz"><img width="100%" src="https://nomteck.com/images/hub/octonove-capataz-v1.webp" alt="Capataz project dashboard for a remodeling team"></a>
+</td>
+<td width="50%" align="center">
+<a href="https://nomteck.com/tools/octorig"><img width="100%" src="https://nomteck.com/images/hub/octorig-v3.webp" alt="A rigged jaguar warrior and an orc with an animated jaw"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<p><strong>Capataz</strong></p>
+<p>Run a remodeling job in English or Spanish. Automate the welcome call, schedule crews, share access notes and track payments.</p>
+<a href="https://nomteck.com/projects/capataz">Kitchen remodel</a>
+</td>
+<td width="50%" valign="top">
+<p><strong>OctoRig Studio</strong></p>
+<p>Reuse one walk cycle across different 3D characters in Blender. Add a voice recording to animate a character’s jaw in sync with speech.</p>
+<a href="https://nomteck.com/tools/octorig">Demo</a> · <a href="https://github.com/Octonove/octorig-studio">Code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+<a href="https://nomteck.com/tools/crbro"><img width="100%" src="https://nomteck.com/images/hub/crbro-v1.webp" alt="CRBRO local memory for AI agents"></a>
+</td>
+<td width="50%" align="center">
+<a href="https://nomteck.com/tools/invokard-studio"><img width="100%" src="https://nomteck.com/images/hub/studio-show-v2.webp" alt="A clay dinosaur, a seaside village and a neon skyline made with Invokard Studio"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<p><strong>CRBRO</strong></p>
+<p>Save a project decision in Claude Code and recall it in Codex. The memory lives in local JSON files you can inspect and edit.</p>
+<a href="https://nomteck.com/tools/crbro">Demo</a> · <a href="https://github.com/Octonove/crbro-memory">Code</a>
+</td>
+<td width="50%" valign="top">
+<p><strong>Invokard Studio</strong></p>
+<p>Cut product footage to the beat or animate a scene from a script. Change the timing, captions or camera moves in code.</p>
+<a href="https://nomteck.com/tools/invokard-studio">Reels</a> · <a href="https://github.com/Octonove/invokard-studio">Code</a>
+</td>
+</tr>
+</table>
 
-Both strategy games are in Spanish.
+## More projects
 
-[Play on itch.io](https://nomteck.itch.io/) · [Character animation with OctoRig](https://nomteck.com/tools/octorig) · [Invokard cards](https://invokard.com/)
+- **[ElectroPlan](https://nomteck.com/projects/electroplan)** checks electrical panel layouts as installers move components and generates project documents.
+- **[BotSEOia](https://nomteck.com/projects/botseoia)** brings Google Business Profile reviews, updates and local visibility into one dashboard.
+- **[Ockham](https://github.com/Octonove/ockham)** flags other places in your JavaScript or TypeScript code where a bug you just fixed may still exist.
+- **[Invokard](https://invokard.com/)** turns specialist workflows into reusable [skills for coding agents](https://github.com/Octonove/invokard-plugin).
+
+## Browser games
+
+Some of the soldiers I designed for Strategyon became playable fighters in Brawliseum. [Watch all three games in 30 seconds](https://nomteck.com/art/nomteck-games.mp4) or [play on itch.io](https://nomteck.itch.io/).
+
+<a href="https://www.youtube.com/watch?v=b7AI4i7w-C4"><img width="32%" src="https://nomteck.com/art/trailer-brawliseum.jpg" alt="Brawliseum trailer, 19 seconds"></a> <a href="https://www.youtube.com/watch?v=Xs11MOjX-0U"><img width="32%" src="https://nomteck.com/art/trailer-strategyon.jpg" alt="Strategyon trailer, 21 seconds"></a> <a href="https://www.youtube.com/watch?v=N8rbyD8IkOU"><img width="32%" src="https://nomteck.com/art/trailer-bastiones-ii.jpg" alt="Bastiones II trailer, 20 seconds"></a>
+
+**Play** · [Brawliseum](https://nomteck.com/games#brawliseum) · [Strategyon](https://nomteck.com/games#strategyon) · [Bastiones II](https://nomteck.com/games#bastiones)
+
+Strategyon and Bastiones II are in Spanish.
+
+<details>
+<summary>Bastiones II · First mission tip</summary>
+
+Use Cruzada (E) and hold any two bridges at once for a total of 25 seconds.
+
+</details>
