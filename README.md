@@ -56,9 +56,9 @@ I build custom software for businesses at [Octonove](https://octonove.com/). I a
 - **[Ockham](https://github.com/Octonove/ockham)** flags other places in your JavaScript or TypeScript code where a bug you just fixed may still exist.
 - **[Invokard](https://invokard.com/)** turns specialist workflows into reusable [skills for coding agents](https://github.com/Octonove/invokard-plugin).
 
-## Browser games
+## Games
 
-Some of the soldiers I designed for Strategyon became playable fighters in Brawliseum. [Watch all three games in 30 seconds](https://nomteck.com/art/nomteck-games.mp4) or [play on itch.io](https://nomteck.itch.io/).
+Some of the soldiers I designed for Strategyon became playable fighters in Brawliseum. [Watch three browser games in 30 seconds](https://nomteck.com/art/nomteck-games.mp4) or [play on itch.io](https://nomteck.itch.io/).
 
 <a href="https://www.youtube.com/watch?v=b7AI4i7w-C4"><img width="32%" src="https://nomteck.com/art/trailer-brawliseum.jpg" alt="Brawliseum trailer, 19 seconds"></a> <a href="https://www.youtube.com/watch?v=Xs11MOjX-0U"><img width="32%" src="https://nomteck.com/art/trailer-strategyon.jpg" alt="Strategyon trailer, 21 seconds"></a> <a href="https://www.youtube.com/watch?v=N8rbyD8IkOU"><img width="32%" src="https://nomteck.com/art/trailer-bastiones-ii.jpg" alt="Bastiones II trailer, 20 seconds"></a>
 
@@ -72,3 +72,13 @@ Strategyon and Bastiones II are in Spanish.
 Use Cruzada (E) and hold any two bridges at once for a total of 25 seconds.
 
 </details>
+
+### New gameplay clips
+
+<a href="https://nomteck.com/games#scream-rider"><img width="32%" src="https://nomteck.com/art/scream-rider.webp" alt="Scream Rider — Link tricks on a bike"></a> <a href="https://nomteck.com/games#dont-wake-him"><img width="32%" src="https://nomteck.com/art/dont-wake-him.webp" alt="Don’t Wake Him — Carry a bed together without waking its owner"></a> <a href="https://nomteck.com/games#sharped-hearts"><img width="32%" src="https://nomteck.com/art/sharped-hearts.webp" alt="Sharped Hearts — Dodge attacks on a shifting mosaic in Godot"></a>
+
+- [Scream Rider](https://nomteck.com/games#scream-rider) · Link tricks on a bike.
+- [Don’t Wake Him](https://nomteck.com/games#dont-wake-him) · Carry a bed together without waking its owner.
+- [Sharped Hearts](https://nomteck.com/games#sharped-hearts) · Dodge attacks on a shifting mosaic in Godot.
+
+[See all six clips on Nomteck](https://nomteck.com/games#clips)
