@@ -75,11 +75,11 @@ Use Cruzada (E) and hold any two bridges at once for a total of 25 seconds.
 
 ### New gameplay clips
 
-<a href="https://nomteck.com/games#sector-09"><img width="48%" src="https://nomteck.com/art/sector-09.webp" alt="Sector 09 — A squad medic reaches a teammate in a tactical simulation"></a> <a href="https://nomteck.com/games#scream-rider"><img width="48%" src="https://nomteck.com/art/scream-rider.webp" alt="Scream Rider — Link tricks on a bike"></a>
+<a href="https://nomteck.com/games#sector-09"><img width="48%" src="https://nomteck.com/art/sector-09-v29.webp" alt="Sector 09 — Isometric view of Vega, Lince and Atlas inside a building in Godot"></a> <a href="https://nomteck.com/games#scream-rider"><img width="48%" src="https://nomteck.com/art/scream-rider.webp" alt="Scream Rider — Link tricks on a bike"></a>
 
 <a href="https://nomteck.com/games#dont-wake-him"><img width="48%" src="https://nomteck.com/art/dont-wake-him.webp" alt="Don’t Wake Him — Carry a bed together without waking its owner"></a> <a href="https://nomteck.com/games#sharped-hearts"><img width="48%" src="https://nomteck.com/art/sharped-hearts.webp" alt="Sharped Hearts — Dodge attacks on a shifting mosaic in Godot"></a>
 
-- [Sector 09](https://nomteck.com/games#sector-09) · Direct a squad from above, then follow the medic at street level. [3D credits](https://nomteck.com/games#sector-09).
+- [Sector 09](https://nomteck.com/games#sector-09) · Command eight soldiers in this tactical game I built with Godot. [Watch the 49-second clip](https://nomteck.com/art/sector-09-v29-en.mp4) and follow Vega’s rescue from above at 0:33. [Screenshots and credits](https://nomteck.com/games#sector-09).
 - [Scream Rider](https://nomteck.com/games#scream-rider) · Turn five seconds of your voice into a bike track.
 - [Don’t Wake Him](https://nomteck.com/games#dont-wake-him) · Carry a bed together without waking its owner.
 - [Sharped Hearts](https://nomteck.com/games#sharped-hearts) · Dodge attacks on a shifting mosaic in Godot.
