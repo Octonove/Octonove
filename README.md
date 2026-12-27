@@ -12,7 +12,7 @@ I build custom software for businesses at [Octonove](https://octonove.com/). I a
 <a href="https://nomteck.com/projects/capataz"><img width="100%" src="https://nomteck.com/images/hub/octonove-capataz-v1.webp" alt="Capataz project dashboard for a remodeling team"></a>
 </td>
 <td width="50%" align="center">
-<a href="https://nomteck.com/tools/octorig"><img width="100%" src="https://nomteck.com/images/hub/octorig-v3.webp" alt="A rigged jaguar warrior and an orc with an animated jaw"></a>
+<a href="https://nomteck.com/tools/octorig"><img width="100%" src="https://nomteck.com/images/hub/octorig-v4.webp" alt="A jaguar, a guitarist, an explorer and a mechanic, each one speaking to the camera"></a>
 </td>
 </tr>
 <tr>
@@ -23,7 +23,7 @@ I build custom software for businesses at [Octonove](https://octonove.com/). I a
 </td>
 <td width="50%" valign="top">
 <p><strong>OctoRig Studio</strong></p>
-<p>Reuse one walk cycle across different 3D characters in Blender. Add a voice recording to animate a character’s jaw in sync with speech.</p>
+<p>Make a 3D character talk. One command turns a GLB and a voice recording into a finished video and an animated model.</p>
 <a href="https://nomteck.com/tools/octorig">Demo</a> · <a href="https://github.com/Octonove/octorig-studio">Code</a>
 </td>
 </tr>
