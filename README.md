@@ -44,7 +44,8 @@ I build custom software for businesses at [Octonove](https://octonove.com/). I a
 <td width="50%" valign="top">
 <p><strong>Invokard Studio</strong></p>
 <p>Cut product footage to the beat or animate a scene from a script. Change the timing, captions or camera moves in code.</p>
-<p>For <a href="https://nomteck.com/tools/invokard-studio#studio-pro"><em>The Interview</em></a>, I animated a dragon and a pastry chef across seven shots using three drawings. Studio Pro runs the optional Wan-AI 5B animation module locally.</p>
+<p>I built a local Spanish lip-sync tool for Studio Pro. Watch it work on a furry character and an illustrated pilot in <a href="https://nomteck.com/tools/invokard-studio#correo"><em>Sunshine by mail</em></a>. For <a href="https://nomteck.com/tools/invokard-studio#studio-pro"><em>The Interview</em></a>, I also refined the mouths by hand.</p>
+<p><a href="https://nomteck.com/tools/invokard-studio#correo"><img src="https://nomteck.com/media/studio-correo-sync40.jpg" alt="Watch Sunshine by mail" width="94"></a> <a href="https://nomteck.com/tools/invokard-studio#studio-pro"><img src="https://nomteck.com/media/studio-entrevista-sync40.jpg" alt="Watch The Interview" width="94"></a></p>
 <a href="https://nomteck.com/tools/invokard-studio">Reels</a> · <a href="https://github.com/Octonove/invokard-studio">Code</a>
 </td>
 </tr>
