@@ -44,6 +44,7 @@ I build custom software for businesses at [Octonove](https://octonove.com/). I a
 <td width="50%" valign="top">
 <p><strong>Invokard Studio</strong></p>
 <p>Cut product footage to the beat or animate a scene from a script. Change the timing, captions or camera moves in code.</p>
+<p>For <a href="https://nomteck.com/tools/invokard-studio#studio-pro"><em>The Interview</em></a>, I animated a dragon and a pastry chef across seven shots using three drawings. Studio Pro runs the optional Wan-AI 5B animation module locally.</p>
 <a href="https://nomteck.com/tools/invokard-studio">Reels</a> · <a href="https://github.com/Octonove/invokard-studio">Code</a>
 </td>
 </tr>
