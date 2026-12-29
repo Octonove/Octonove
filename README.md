@@ -44,8 +44,8 @@ I build custom software for businesses at [Octonove](https://octonove.com/). I a
 <td width="50%" valign="top">
 <p><strong>Invokard Studio</strong></p>
 <p>Cut product footage to the beat or animate a scene from a script. Change the timing, captions or camera moves in code.</p>
-<p>I built a local Spanish lip-sync tool for Studio Pro. Watch it work on a furry character and an illustrated pilot in <a href="https://nomteck.com/tools/invokard-studio#correo"><em>Sunshine by mail</em></a>. For <a href="https://nomteck.com/tools/invokard-studio#studio-pro"><em>The Interview</em></a>, I also refined the mouths by hand.</p>
-<p><a href="https://nomteck.com/tools/invokard-studio#correo"><img src="https://nomteck.com/media/studio-correo-sync40.jpg" alt="Watch Sunshine by mail" width="94"></a> <a href="https://nomteck.com/tools/invokard-studio#studio-pro"><img src="https://nomteck.com/media/studio-entrevista-sync40.jpg" alt="Watch The Interview" width="94"></a></p>
+<p>I built English and Spanish lip sync for Studio Pro. In <a href="https://nomteck.com/tools/invokard-studio#firefly"><em>Am I Glowing?</em></a> and <a href="https://nomteck.com/tools/invokard-studio#all-winter"><em>All Winter</em></a>, two characters share a shot. The tool finds both mouths and follows the faces through each turn of dialogue. I added the finishing effects in the edit. <a href="https://nomteck.com/tools/invokard-studio#studio-pro"><em>The Interview</em></a> includes manual lip adjustments.</p>
+<p><a href="https://nomteck.com/tools/invokard-studio#firefly"><img src="https://nomteck.com/media/studio-glow-sync41.jpg" alt="Watch Am I Glowing?" width="94"></a> <a href="https://nomteck.com/tools/invokard-studio#all-winter"><img src="https://nomteck.com/media/studio-winter-sync41.jpg" alt="Watch All Winter" width="94"></a> <a href="https://nomteck.com/tools/invokard-studio#studio-pro"><img src="https://nomteck.com/media/studio-entrevista-sync40.jpg" alt="Watch The Interview" width="94"></a></p>
 <a href="https://nomteck.com/tools/invokard-studio">Reels</a> · <a href="https://github.com/Octonove/invokard-studio">Code</a>
 </td>
 </tr>
