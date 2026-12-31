@@ -12,7 +12,7 @@ I build custom software for businesses at [Octonove](https://octonove.com/). I a
 <a href="https://nomteck.com/projects/capataz"><img width="100%" src="https://nomteck.com/images/hub/octonove-capataz-v1.webp" alt="Capataz project dashboard for a remodeling team"></a>
 </td>
 <td width="50%" align="center">
-<a href="https://nomteck.com/tools/octorig"><img width="100%" src="https://nomteck.com/images/hub/octorig-v4.webp" alt="A jaguar, a guitarist, an explorer and a mechanic, each one speaking to the camera"></a>
+<a href="https://nomteck.com/tools/octorig"><img width="100%" src="https://nomteck.com/images/hub/octorig-lucio-v1.webp" alt="Lucio faces a training dummy in Best of Three"></a>
 </td>
 </tr>
 <tr>
@@ -24,7 +24,7 @@ I build custom software for businesses at [Octonove](https://octonove.com/). I a
 <td width="50%" valign="top">
 <p><strong>OctoRig Studio</strong></p>
 <p>Make a 3D character talk. One command turns a GLB and a voice recording into a finished video and an animated model.</p>
-<a href="https://nomteck.com/tools/octorig">Demo</a> · <a href="https://github.com/Octonove/octorig-studio">Code</a>
+<a href="https://nomteck.com/tools/octorig#best-of-three">Lucio</a> · <a href="https://nomteck.com/tools/octorig#suspense">Horror shorts</a> · <a href="https://github.com/Octonove/octorig-studio">Code</a>
 </td>
 </tr>
 <tr>
@@ -43,6 +43,7 @@ I build custom software for businesses at [Octonove](https://octonove.com/). I a
 </td>
 <td width="50%" valign="top">
 <p><strong>Invokard Studio</strong></p>
+<p><a href="https://nomteck.com/tools/invokard-studio#gallos-de-tinta">Gallos de Tinta · 9 s</a> follows one argument from ink to screen print to a 3D tavern built with Studio Pro.</p>
 <p>Cut product footage to the beat or animate a scene from a script. Change the timing, captions or camera moves in code.</p>
 <p>For <a href="https://nomteck.com/tools/invokard-studio#studio-pro"><em>The Interview</em></a>, I turned three drawings into seven shots of a dragon applying for a job at a bakery, then refined the lip sync by hand. For <a href="https://nomteck.com/tools/invokard-studio#vox-07"><em>VOX-07</em></a>, I built two robot pilots in Blender and used a development version of Studio Pro to animate their mouths across eleven lines of dialogue.</p>
 <p><a href="https://nomteck.com/tools/invokard-studio#studio-pro"><img src="https://nomteck.com/media/studio-entrevista-sync40.jpg" alt="Watch The Interview with English subtitles" width="135"></a> <a href="https://nomteck.com/tools/invokard-studio#vox-07"><img src="https://nomteck.com/media/studio-vox07.jpg" alt="Watch VOX-07 with Pip and Moss" width="135"></a></p>
@@ -60,9 +61,11 @@ I build custom software for businesses at [Octonove](https://octonove.com/). I a
 
 ## Games
 
-Some of the soldiers I designed for Strategyon became playable fighters in Brawliseum. [Watch three browser games in 30 seconds](https://nomteck.com/art/nomteck-games.mp4) or [play on itch.io](https://nomteck.itch.io/).
+Some of the soldiers I designed for Strategyon became playable fighters in Brawliseum. [Watch three games in 30 seconds](https://nomteck.com/art/games-31.mp4) or [play on itch.io](https://nomteck.itch.io/).
 
-<a href="https://www.youtube.com/watch?v=b7AI4i7w-C4"><img width="32%" src="https://nomteck.com/art/trailer-brawliseum.jpg" alt="Brawliseum trailer, 19 seconds"></a> <a href="https://www.youtube.com/watch?v=Xs11MOjX-0U"><img width="32%" src="https://nomteck.com/art/trailer-strategyon.jpg" alt="Strategyon trailer, 21 seconds"></a> <a href="https://www.youtube.com/watch?v=N8rbyD8IkOU"><img width="32%" src="https://nomteck.com/art/trailer-bastiones-ii.jpg" alt="Bastiones II trailer, 20 seconds"></a>
+<a href="https://nomteck.com/art/brio-v.mp4"><img width="32%" src="https://nomteck.com/art/brio-03-impacto-glaciar.webp" alt="Brawliseum in Godot · Brío V · 33 seconds"></a> <a href="https://www.youtube.com/watch?v=Xs11MOjX-0U"><img width="32%" src="https://nomteck.com/art/trailer-strategyon.jpg" alt="Strategyon trailer, 21 seconds"></a> <a href="https://www.youtube.com/watch?v=N8rbyD8IkOU"><img width="32%" src="https://nomteck.com/art/trailer-bastiones-ii.jpg" alt="Bastiones II trailer, 20 seconds"></a>
+
+The Brío V footage shows my Godot build. The browser edition is a separate version.
 
 **Play** · [Brawliseum](https://nomteck.com/games#brawliseum) · [Strategyon](https://nomteck.com/games#strategyon) · [Bastiones II](https://nomteck.com/games#bastiones)
 
@@ -77,11 +80,11 @@ Use Cruzada (E) and hold any two bridges at once for a total of 25 seconds.
 
 ### New gameplay clips
 
-<a href="https://nomteck.com/games#sector-09"><img width="48%" src="https://nomteck.com/art/sector-09-v29.webp" alt="Sector 09 — Isometric view of Vega, Lince and Atlas inside a building in Godot"></a> <a href="https://nomteck.com/games#scream-rider"><img width="48%" src="https://nomteck.com/art/scream-rider.webp" alt="Scream Rider — Link tricks on a bike"></a>
+<a href="https://nomteck.com/games#sector-09"><img width="48%" src="https://nomteck.com/art/d34-sector-09-01-vado.webp" alt="Sector 09 — A squad heading for the river in Vado del Fresno"></a> <a href="https://nomteck.com/games#scream-rider"><img width="48%" src="https://nomteck.com/art/scream-rider.webp" alt="Scream Rider — Link tricks on a bike"></a>
 
 <a href="https://nomteck.com/games#dont-wake-him"><img width="48%" src="https://nomteck.com/art/dont-wake-him.webp" alt="Don’t Wake Him — Carry a bed together without waking its owner"></a> <a href="https://nomteck.com/games#sharped-hearts"><img width="48%" src="https://nomteck.com/art/sharped-hearts.webp" alt="Sharped Hearts — Dodge attacks on a shifting mosaic in Godot"></a>
 
-- [Sector 09](https://nomteck.com/games#sector-09) · Command eight soldiers in this tactical game I built with Godot. [Watch the 49-second clip](https://nomteck.com/art/sector-09-v29-en.mp4) and follow Vega’s rescue from above at 0:33. [Screenshots and credits](https://nomteck.com/games#sector-09).
+- [Sector 09](https://nomteck.com/games#sector-09) · Two squads of eight face each other at Vado del Fresno. [Watch the 34-second match edit](https://nomteck.com/art/doctrina-34.mp4) for a ground-level view of the advance and the grenade blast from above. [Model and motion credits](https://nomteck.com/art/sector09-credits.txt)
 - [Scream Rider](https://nomteck.com/games#scream-rider) · Turn five seconds of your voice into a bike track.
 - [Don’t Wake Him](https://nomteck.com/games#dont-wake-him) · Carry a bed together without waking its owner.
 - [Sharped Hearts](https://nomteck.com/games#sharped-hearts) · Dodge attacks on a shifting mosaic in Godot.
