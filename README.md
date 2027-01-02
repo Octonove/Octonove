@@ -12,7 +12,7 @@ I build custom software for businesses at [Octonove](https://octonove.com/). I a
 <a href="https://nomteck.com/projects/capataz"><img width="100%" src="https://nomteck.com/images/hub/octonove-capataz-v1.webp" alt="Capataz project dashboard for a remodeling team"></a>
 </td>
 <td width="50%" align="center">
-<a href="https://nomteck.com/tools/octorig#showreel"><img width="100%" src="https://nomteck.com/art/octorig-showreel-40.jpg" alt="Watch OctoRig Studio in 40 seconds with Lucio, the orc and Anfitrión"></a>
+<a href="https://nomteck.com/tools/octorig#el-capitan"><img width="100%" src="https://raw.githubusercontent.com/Octonove/octorig-studio/main/docs/media/capitan.gif" alt="El Capitán in sync across the studio model, game export and untextured 3D mesh"></a>
 </td>
 </tr>
 <tr>
@@ -23,8 +23,8 @@ I build custom software for businesses at [Octonove](https://octonove.com/). I a
 </td>
 <td width="50%" valign="top">
 <p><strong>OctoRig Studio</strong></p>
-<p>Make a 3D character talk. One command turns a GLB and a voice recording into a finished video and an animated model.</p>
-<a href="https://nomteck.com/art/octorig-showreel-40.mp4">Watch with sound · 40 s</a> · <a href="https://nomteck.com/tools/octorig#suspense">Horror shorts</a> · <a href="https://github.com/Octonove/octorig-studio">Code</a>
+<p>Move a smile and a blink between two 3D characters while keeping the body animation. Compare the studio, game and clay versions of El Capitán.</p>
+<a href="https://nomteck.com/tools/octorig#el-capitan">Rotate El Capitán</a> · <a href="https://nomteck.com/art/octorig-showreel-40.mp4">Showreel · 40 s</a> · <a href="https://nomteck.com/tools/octorig#suspense">Horror shorts</a> · <a href="https://github.com/Octonove/octorig-studio">Code</a>
 </td>
 </tr>
 <tr>
