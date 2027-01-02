@@ -52,13 +52,13 @@ I build custom software for businesses at [Octonove](https://octonove.com/). I a
 </tr>
 </table>
 
-## First watch · Three characters on a moving deck
+## Midway · The warning on Akagi
 
-[![A lookout lowers his binoculars and two sailors brace for a wave](https://raw.githubusercontent.com/Octonove/deck-scenes/main/media/preview.gif)](https://nomteck.com/tools/octorig#deck-scenes)
+[![A sailor points overhead. The deck erupts behind the crew as they scatter and take cover.](https://raw.githubusercontent.com/Octonove/octorig-studio/main/docs/media/midway-akagi.gif)](https://nomteck.com/tools/octorig#midway)
 
-I gave the sailors different reaction times and locked each foot to the deck as the ship rolls. Listen for the bell and the first two footsteps.
+I gave each sailor a different first reaction. Watch the man closest to the camera as the deck erupts behind him. I made the film with a custom engine and Blender. In OctoRig you can direct a separate three-person scene called *First watch*.
 
-[Watch with sound · 12 s](https://nomteck.com/tools/octorig#deck-scenes) · [Open the scene](https://github.com/Octonove/deck-scenes) · [Direct your own crew](https://github.com/Octonove/octorig-studio/blob/main/docs/CREW.md)
+[Watch Midway with sound · 11 s](https://nomteck.com/art/midway-akagi-en.mp4) · [Film credits](https://nomteck.com/art/midway-credits.txt) · [Direct your own crew](https://github.com/Octonove/octorig-studio/blob/main/docs/CREW.md) · [Open Deck Scenes](https://github.com/Octonove/deck-scenes)
 
 ## More projects
 
