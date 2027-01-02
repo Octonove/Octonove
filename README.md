@@ -61,6 +61,16 @@ I build custom software for businesses at [Octonove](https://octonove.com/). I a
 
 ## Games
 
+**[Watch three games with sound in 24 seconds](https://nomteck.com/art/nomteck-play-24.mp4)** · [Full clips and screenshots](https://nomteck.com/games#clips)
+
+<a href="https://nomteck.com/art/furia-gt-rafaga.mp4"><img width="32%" src="https://nomteck.com/art/rafaga-salida-sm.webp" alt="FURIA GT · Cars 33 and 27 line up at Sierra Roja"></a> <a href="https://nomteck.com/art/sector09-umbral37.mp4"><img width="32%" src="https://nomteck.com/art/umbral-patrulla-sm.webp" alt="Sector 09 · A patrol crosses the snow in Cumbre Norte"></a> <a href="https://nomteck.com/art/arena-blitz-cataclismo.mp4"><img width="32%" src="https://nomteck.com/art/trio-cataclismo-sm.webp" alt="Arena Blitz · Sima, Volt and Yunque chain their attacks in the Cataclismo replay"></a>
+
+- [FURIA GT · Ráfaga](https://nomteck.com/games#furia-gt) · I gave each of the ten cars a different engine sound. Listen as the camera switches between drivers at Sierra Roja. [Sound and lighting credits](https://nomteck.com/art/rafaga-credits.txt)
+- [Sector 09 · Umbral 37](https://nomteck.com/games#sector-09) · Follow the patrol through three maps. At 0:29, compare Azor’s foot placement and rifle movement across two builds. [Model and motion credits](https://nomteck.com/art/umbral37-credits.txt)
+- [Arena Blitz · Relevo 1.22](https://nomteck.com/games#arena-blitz) · The replay brings you close enough to see how three attacks combine. Listen for the difference between Volt’s discharge and Yunque’s hammer. [More ability sounds](https://nomteck.com/art/arena-relevo-poderes.mp4)
+
+### Play in your browser
+
 Some of the soldiers I designed for Strategyon became playable fighters in Brawliseum. [Watch three games in 30 seconds](https://nomteck.com/art/partidas-impulso.mp4) or [play on itch.io](https://nomteck.itch.io/).
 
 <a href="https://nomteck.com/art/brio-v.mp4"><img width="32%" src="https://nomteck.com/art/brio-03-impacto-glaciar.webp" alt="Brawliseum in Godot · Brío V · 33 seconds"></a> <a href="https://nomteck.com/art/strategyon-impulso.mp4"><img width="32%" src="https://nomteck.com/art/impulso-puente.webp" alt="Strategyon · Impulso. Watch Hannibal cross the river in Godot, 1:16"></a> <a href="https://www.youtube.com/watch?v=N8rbyD8IkOU"><img width="32%" src="https://nomteck.com/art/trailer-bastiones-ii.jpg" alt="Bastiones II trailer, 20 seconds"></a>
@@ -78,19 +88,13 @@ Use Cruzada (E) and hold any two bridges at once for a total of 25 seconds.
 
 </details>
 
-### New gameplay clips
+### More game footage
 
-<a href="https://nomteck.com/games#sector-09"><img width="48%" src="https://nomteck.com/art/d34-sector-09-01-vado.webp" alt="Sector 09 — A squad heading for the river in Vado del Fresno"></a> <a href="https://nomteck.com/games#scream-rider"><img width="48%" src="https://nomteck.com/art/scream-rider.webp" alt="Scream Rider — Link tricks on a bike"></a>
+<a href="https://nomteck.com/games#scream-rider"><img width="24%" src="https://nomteck.com/art/scream-rider.webp" alt="Scream Rider · Bike tricks"></a> <a href="https://nomteck.com/games#dont-wake-him"><img width="24%" src="https://nomteck.com/art/dont-wake-him.webp" alt="Don’t Wake Him · Two thieves carry a bed"></a> <a href="https://nomteck.com/games#sharped-hearts"><img width="24%" src="https://nomteck.com/art/vigilia-duelo.webp" alt="Sharped Hearts · A duel on shifting floor tiles"></a> <a href="https://nomteck.com/games#siempre-fuimos-cinco"><img width="24%" src="https://nomteck.com/art/siempre-fuimos-cinco.webp" alt="Siempre fuimos cinco · Find the discrepancy in the family photos"></a>
 
-<a href="https://nomteck.com/games#dont-wake-him"><img width="48%" src="https://nomteck.com/art/dont-wake-him.webp" alt="Don’t Wake Him — Carry a bed together without waking its owner"></a> <a href="https://nomteck.com/games#sharped-hearts"><img width="48%" src="https://nomteck.com/art/vigilia-duelo.webp" alt="Sharped Hearts · Vigilia XIII. Three rounds on a moving path"></a>
-
-- [Sector 09](https://nomteck.com/games#sector-09) · Two squads of eight face each other at Vado del Fresno. [Watch the 34-second match edit](https://nomteck.com/art/doctrina-34.mp4) for a ground-level view of the advance and the grenade blast from above. [Model and motion credits](https://nomteck.com/art/sector09-credits.txt)
-- [Scream Rider](https://nomteck.com/games#scream-rider) · Turn five seconds of your voice into a bike track.
+- [Scream Rider](https://nomteck.com/games#scream-rider) · Keep the bike upright to carry a combo over the next hill.
 - [Don’t Wake Him](https://nomteck.com/games#dont-wake-him) · Carry a bed together without waking its owner.
 - [Sharped Hearts · Vigilia XIII](https://nomteck.com/games#sharped-hearts) · Move the tiles under your feet to dodge an attack.
+- [Siempre fuimos cinco](https://nomteck.com/games#siempre-fuimos-cinco) · Use the cassette recording to spot who is out of place in the family photos.
 
-[![Prisma fires across the arena in a three-on-three match](https://nomteck.com/art/relevo-accion.webp)](https://nomteck.com/games#arena-blitz)
-
-**[Arena Blitz · Relevo 1.22](https://nomteck.com/art/arena-relevo-122.mp4)** · [Listen to each fighter’s abilities](https://nomteck.com/art/arena-relevo-poderes.mp4)
-
-[See all six clips on Nomteck](https://nomteck.com/games#clips)
+[See all seven clips on Nomteck](https://nomteck.com/games#clips)
